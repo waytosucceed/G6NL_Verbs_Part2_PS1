@@ -1,0 +1,160 @@
+{
+  "heading": "Transitive, Intransitive, and Modal Verbs",
+  "topics": [
+    {
+      "heading": "Transitive, Intransitive, and Modal Verbs",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Which modal verb best completes the sentence?<br>You ______ finish your homework before playing outside.",
+    "options": ["can", "should", "might", "would"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the correct modal verb to express ability:<br>She ______ speak three languages fluently.",
+    "options": ["must", "can", "should", "might"],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Select the appropriate modal verb for permission:<br>______ I borrow your pencil?",
+    "options": ["Can", "Must", "Might", "Would"],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which modal verb indicates a suggestion?<br>We ______ visit the new museum this weekend.",
+    "options": ["can", "might", "should", "must"],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Identify the modal verb that shows a future possibility:<br>They ______ travel to Japan next year.",
+    "options": ["must", "can", "might", "should"],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Choose the correct modal verb to express ability in the past:<br>When she was five, she ______ already read.",
+    "options": ["can", "could", "must", "should"],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Select the modal verb that best fits the sentence:<br>We ______ be late if we don't leave now.",
+    "options": ["can", "should", "might", "must"],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which modal verb is used to make a polite request?<br>______ you please pass the salt?",
+    "options": ["Might", "Must", "Should", "Would"],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Select the modal verb that best expresses a suggestion:<br>We ______ try the new restaurant downtown.",
+    "options": ["must", "can", "should", "might"],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Which modal verb indicates prohibition?<br>You ______ smoke in the library.",
+    "options": ["must", "can't", "should", "might"],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Identify the highlighted verb.<br>The artist <b>painted</b> a beautiful sunset on the wall.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the highlighted verb.<br>The dog <b>barked</b> loudly.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the highlighted verb.<br>She <b>wrote</b> a letter to her friend yesterday.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the highlighted verb.<br>The sun <b>rose</b> slowly above the horizon.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the highlighted verb.<br>The students <b>worked</b> hard.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the highlighted verb.<br>The player <b>kicked</b> the ball into the goal.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the highlighted verb.<br>The chef <b>cooked</b> a delicious meal for the guests.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the highlighted verb.<br>The birds <b>flew</b> high above the trees.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Identify the highlighted verb.<br>The storm <b>destroyed</b> many houses near the coast.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "What does the word <b>catastrophic</b> mean?",
+    "options": [
+      "Causing great joy or celebration",
+      "Causing great damage or suffering",
+      "Slightly harmful but manageable",
+      "A surprising or exciting event"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "Which sentence correctly uses the word <b>devastating</b>?",
+    "options": [
+      "The party had a devastating amount of fun.",
+      "The movie had a devastating ending that made everyone laugh.",
+      "The flood had a devastating effect on the village, destroying homes.",
+      "The weather was devastatingly calm and quiet."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": "The severity of the storm forced everyone to stay indoors.<br>What does <b>severity</b> mean in this sentence?",
+    "options": [
+      "Mildness or gentleness",
+      "Strength or seriousness",
+      "Unimportance or carelessness",
+      "The beauty of something"
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
